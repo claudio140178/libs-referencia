@@ -10,7 +10,7 @@ $repos = @(
 "shadcn/improve","NVIDIA/SkillSpector","deepseek-ai/deepseek-harness","omacom/omarchy",
 "stablyai/orca","chaseai-yt/claudex-loop","petergyang/no-ai-slop","firecrawl/anydoc",
 "tt-a1i/archify","calesthio/OpenMontage","browser-use/video-use","obra/superpowers",
-"WorldFlowAI/everything-claude-code","ruvnet/ruflo","nexu-io/open-design","Caliko06/spidi-crawler",
+"affaan-m/ECC","ruvnet/ruflo","nexu-io/open-design","Caliko06/spidi-crawler",
 "Ryze-AI-Adgent/open-seo-mcp-skills","nowork-studio/notfair-plugin","morluto/rea",
 "Jude-Nwachukwu/gtm-attribution-insight-tag","hypit-ai/hypit","ognjengt/founder-skills",
 "docling-project/docling","Jakeschincariol/linkedin-agent-skill","niagalves/guia-basico-LGPD",

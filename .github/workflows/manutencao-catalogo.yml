@@ -1,0 +1,43 @@
+name: Manutenção do catálogo
+
+on:
+  schedule:
+    - cron: "17 11 * * 1"   # toda segunda, 08:17 em Brasília
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  manutencao:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Checar repositórios do catálogo
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          RELATORIO: ${{ runner.temp }}/relatorio.md
+        run: python setup/manutencao_catalogo.py
+      - name: Gravar correções automáticas (apagados/renomeados)
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "libs-referencia-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -am "manutencao: remove repos apagados e atualiza links renomeados"
+            git push
+          fi
+      - name: Atualizar issue de manutenção
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          titulo="Manutenção do catálogo"
+          num=$(gh issue list --state open --search "in:title \"$titulo\"" --json number --jq '.[0].number')
+          if [ -n "$num" ]; then
+            gh issue edit "$num" --body-file "$RUNNER_TEMP/relatorio.md"
+          else
+            gh issue create --title "$titulo" --body-file "$RUNNER_TEMP/relatorio.md"
+          fi

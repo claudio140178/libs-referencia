@@ -1,5 +1,5 @@
 ﻿# =====================================================================
-#  Instalador do agente "kickoff-projeto" v6 para Claude Code (Windows)
+#  Instalador do agente "kickoff-projeto" v7 para Claude Code (Windows)
 #  Rode:  powershell -ExecutionPolicy Bypass -File .\instalar-kickoff.ps1
 # =====================================================================
 $ErrorActionPreference = 'Stop'
@@ -91,7 +91,7 @@ if (Test-Path (Join-Path $cat '.git')) {
 $catReadme = Join-Path $cat 'README.md'
 $catHash = if (Test-Path $catReadme) { (Get-FileHash $catReadme -Algorithm SHA256).Hash.Substring(0,16) } else { '' }
 $catPath = $cat -replace '\\','/'
-$lembrete = "PROJETO EM ANDAMENTO: siga .claude/KICKOFF.md. Antes de adicionar qualquer lib/ferramenta/serviço novo nesta sessão, consulte o catálogo $catPath/README.md (e as pastas por área) e prefira o que já está lá; se usar algo fora do catálogo, diga por quê. SEMPRE use os subagentes do catálogo instalados em ~/.claude/agents (origem $catPath/ai-agents) quando a tarefa combinar: delegue a eles (ex.: Reality Checker antes de dar algo por pronto, Code Reviewer e AI-Generated Code Security Auditor antes de subir, PPC/Tracking/Search Query para campanhas, SEO/AI Citation para sites, Multi-Agent Systems Architect para enxames)."
+$lembrete = "PROJETO EM ANDAMENTO: siga .claude/KICKOFF.md. Antes de adicionar qualquer lib/ferramenta/serviço novo nesta sessão, consulte o catálogo $catPath/README.md (e as pastas por área) e prefira o que já está lá; se usar algo fora do catálogo, diga por quê. SEMPRE use os subagentes do catálogo instalados em ~/.claude/agents (origem $catPath/ai-agents) quando a tarefa combinar: delegue a eles (ex.: Reality Checker antes de dar algo por pronto, Code Reviewer e AI-Generated Code Security Auditor antes de subir, PPC/Tracking/Search Query para campanhas, SEO/AI Citation para sites, Multi-Agent Systems Architect para enxames). Se notar no catálogo um item arquivado, abandonado ou superado, atualize ou apague a entrada em $catPath (commit + push) e avise o usuário."
 
 # Agentes do catálogo: instala/atualiza sozinho as pastas de ai-agents marcadas com .auto-instalar
 $agDest = Join-Path $env:USERPROFILE '.claude\agents'
@@ -225,6 +225,11 @@ if ($atual -notmatch 'Subagentes do catálogo') {
   $regra3 = "`r`n## Subagentes do catálogo (sempre)`r`n- Em TODO projeto (novo ou em andamento), use os subagentes instalados em ~/.claude/agents que vêm do libs-referencia (pasta ai-agents, inclusive os que forem adicionados depois): delegue a eles quando a tarefa combinar com a especialidade.`r`n- Mínimo por entrega: Code Reviewer e AI-Generated Code Security Auditor antes de subir código; Reality Checker antes de dar algo por pronto.`r`n- O hook instala sozinho os agentes novos do catálogo; eles aparecem na sessão seguinte.`r`n"
   [IO.File]::WriteAllText($claudeMd, $atual + $regra3, $semBom)
 }
+$atual = [IO.File]::ReadAllText($claudeMd)
+if ($atual -notmatch 'Catálogo sempre atualizado') {
+  $regra4 = "`r`n## Catálogo sempre atualizado (sempre)`r`n- O libs-referencia é usado em todo projeto, automaticamente. Ao consultá-lo, se um item estiver arquivado, abandonado há muito tempo, com link quebrado ou superado por outro do catálogo, atualize a entrada ou apague-a (commit + push no claudio140178/libs-referencia) e avise o usuário em uma linha.`r`n- Toda segunda um GitHub Action remove repos apagados, corrige links renomeados e lista na issue 'Manutenção do catálogo' o que está arquivado ou parado há 18+ meses; quando o usuário pedir, apague os itens marcados.`r`n"
+  [IO.File]::WriteAllText($claudeMd, $atual + $regra4, $semBom)
+}
 
 # catálogo local: garante o clone em Documents (o hook faz git pull a cada sessão)
 $catDir = Join-Path $env:USERPROFILE 'Documents\libs-referencia'
@@ -243,4 +248,4 @@ if ((Test-Path 'D:\reference-libs') -and -not (Test-Path 'C:\reference-libs')) {
   } else { Write-Host "C: com menos de 1 GB livre - copia leve pulada (kickoff usa o D:)" -ForegroundColor Yellow }
 }
 
-Write-Host "OK - kickoff-projeto v6 instalado (auditoria GEO + subagentes do catalogo automaticos)." -ForegroundColor Green
+Write-Host "OK - kickoff-projeto v7 instalado (GEO + subagentes + manutencao do catalogo)." -ForegroundColor Green
