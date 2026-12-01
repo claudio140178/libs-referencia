@@ -62,7 +62,7 @@ Cuidado: auditoria propria (set/2026) encontrou bugs reais (regra de reserva min
 
 - [Archify](https://github.com/tt-a1i/archify) — Agent Skill (Cursor, Claude Code, Codex CLI, OpenCode, DeepSeek Harness) que gera diagramas de arquitetura/workflow/sequência/data-flow a partir de JSON IR tipado; saída HTML autocontida com animação e export PNG/SVG/WebM; MIT
 
-- [OpenMontage](https://github.com/calesthio/OpenMontage) — sistema agêntico open-source de produção de vídeo: 12 pipelines, 100+ ferramentas, 700+ skills de produção; transforma um AI coding assistant (Claude Code, Cursor, Codex) em estúdio de vídeo completo (pesquisa, roteiro, assets, edição, timeline, render); AGPL-3.0
+- [OpenMontage](https://github.com/OpenMontageInc/OpenMontage) — sistema agêntico open-source de produção de vídeo: 12 pipelines, 100+ ferramentas, 700+ skills de produção; transforma um AI coding assistant (Claude Code, Cursor, Codex) em estúdio de vídeo completo (pesquisa, roteiro, assets, edição, timeline, render); AGPL-3.0
 
 - [video-use](https://github.com/browser-use/video-use) — edita vídeo via conversa com coding agents (Claude Code, Codex etc): corta silêncios/vícios de fala, color grading, legendas, overlays de animação (HyperFrames/Remotion/Manim/PIL) em sub-agentes paralelos, self-eval em cada corte; usa transcrição + visuais sob demanda em vez de frame a frame
 
@@ -146,7 +146,7 @@ Cuidado: auditoria propria (set/2026) encontrou bugs reais (regra de reserva min
 
 - [React Bits](https://github.com/DavidHDev/react-bits)  215+ componentes React animados gratis (referencia visual padrao, ver frontend/NOTES.md): text animations (33), animations/cursor/hover (38), components/cards/carrosseis (48), micro-interacoes (34), backgrounds com gradientes/particulas/shaders (63); cada um em JS ou TS, com CSS ou Tailwind, demo ao vivo com controles; tem MCP para agentes; licenca MIT + Commons Clause (pode usar em projetos, nao pode revender os componentes)
 
-- [OpenReply](https://github.com/diwenne/openreply)  ManyChat open-source para Instagram: comentario com palavra-chave (ex: LINK) no post/reel ou resposta de Story dispara DM automatico via API oficial da Meta (sem scraping/senha); resposta publica opcional, links rastreados com CTR, ate 2 botoes, follow gate (so manda o link se seguir), {username}, rate limit 750/h com fila, varias contas, workspaces para clientes, inbox, logs, API/MCP read-only, interface em PT-BR; self-hosted (Next.js + Prisma/Postgres + Redis + worker), deploy Vercel; MIT
+- [OpenReply](https://github.com/diwennee/openreply)  ManyChat open-source para Instagram: comentario com palavra-chave (ex: LINK) no post/reel ou resposta de Story dispara DM automatico via API oficial da Meta (sem scraping/senha); resposta publica opcional, links rastreados com CTR, ate 2 botoes, follow gate (so manda o link se seguir), {username}, rate limit 750/h com fila, varias contas, workspaces para clientes, inbox, logs, API/MCP read-only, interface em PT-BR; self-hosted (Next.js + Prisma/Postgres + Redis + worker), deploy Vercel; MIT
 
 - [Airgorah](https://github.com/martin-olivier/airgorah)  software de auditoria de seguranca WiFi com interface grafica (Rust + GTK4, so Linux): captura trafego WiFi proximo, descobre clientes conectados, desautenticacao, captura de handshake/PMKID e teste de forca da senha do roteador; exige placa com modo monitor e injecao de pacotes. ATENCAO: usar so em redes proprias ou com autorizacao (atacar rede alheia e crime); MIT
 
