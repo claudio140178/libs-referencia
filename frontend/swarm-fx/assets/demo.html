@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swarm FX demo</title>
+<meta name="claude:search" content="Painel demonstrativo animado de um enxame de agentes de IA em estilo HUD futurista. Cada nome de projeto gera uma variação visual diferente: esfera, galáxia, anel, hélice, funil, cubo ou teia tecida por aranhas, com várias paletas, fundos e animações. Tem botão para sortear outra variação; os dados são de exemplo.">
+<style>
+body{margin:0;background:#03070d}
+.ctl{position:fixed;right:12px;bottom:12px;z-index:20;display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:flex-end;max-width:calc(100vw - 24px);font:600 12px ui-monospace,Menlo,Consolas,monospace}
+.ctl input,.ctl button{font:inherit;min-height:44px;border-radius:4px;border:1px solid #9fdfff;background:rgba(3,7,13,.9);color:#e6f7ff;padding:0 12px}
+.ctl input{width:150px;font-size:16px}
+.ctl select{font:inherit;font-size:16px;min-height:44px;border-radius:4px;border:1px solid #9fdfff;background:rgba(3,7,13,.9);color:#e6f7ff;padding:0 8px}
+.ctl button{cursor:pointer;letter-spacing:.08em}
+.ctl button.go{background:#e6f7ff;color:#03070d}
+.ctl :focus-visible{outline:2px solid #fff;outline-offset:2px}
+.ctl output{flex-basis:100%;text-align:right;color:#9fdfff;font-weight:400;font-size:11px;text-shadow:0 1px 2px #000}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<form class="ctl" aria-label="Variação">
+  <output id="info"></output>
+  <label><span hidden>Forma</span><select id="shape" aria-label="Forma da orb"><option value="">forma: auto</option></select></label>
+  <label><span hidden>Projeto ou seed</span><input id="seed" value="OMNI SWARM" aria-label="Projeto ou seed"></label>
+  <button type="submit">VER</button>
+  <button type="button" class="go" id="dice">SORTEAR</button>
+</form>
+<script src="swarm-fx.js"></script>
+<script>
+{
+  const app = document.getElementById('app'), seed = document.getElementById('seed'), info = document.getElementById('info'), shape = document.getElementById('shape');
+  shape.insertAdjacentHTML('beforeend', SwarmFX.shapes.map(x => `<option>${x}</option>`).join(''));
+  shape.addEventListener('change', () => show(seed.value.trim() || 'OMNI SWARM'));
+  let fx;
+  const show = s => {
+    if (fx) fx.destroy();
+    const v = SwarmFX.variant(s);
+    if (shape.value) v.orb = shape.value;
+    fx = SwarmFX.mount(app, Object.assign({}, v, { title: s.toUpperCase().slice(0, 28), subtitle: 'DEMO · DADOS DE EXEMPLO', counterLabel: 'sinais processados (exemplo)' }));
+    SwarmFX.demo(fx);
+    info.textContent = `${v.orb} · ${v.palette} · fundo ${v.bg} · entrada ${v.entrada} · fonte ${v.font}`;
+  };
+  document.querySelector('.ctl').addEventListener('submit', e => { e.preventDefault(); show(seed.value.trim() || 'OMNI SWARM'); });
+  document.getElementById('dice').addEventListener('click', () => { seed.value = 'projeto-' + Math.random().toString(36).slice(2, 7); show(seed.value); });
+  show(seed.value);
+}
+</script>
+</body>
+</html>
