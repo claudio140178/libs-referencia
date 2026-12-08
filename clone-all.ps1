@@ -11,7 +11,7 @@ $repos = @(
 "stablyai/orca","chaseai-yt/claudex-loop","petergyang/no-ai-slop","firecrawl/anydoc",
 "tt-a1i/archify","OpenMontageInc/OpenMontage","browser-use/video-use","obra/superpowers",
 "affaan-m/ECC","ruvnet/ruflo","nexu-io/open-design","Caliko06/spidi-crawler",
-"Ryze-AI-Adgent/open-seo-mcp-skills","nowork-studio/notfair-plugin","morluto/rea",
+"Ryze-AI-Adgent/open-seo-mcp-claude-skills","nowork-studio/notfair-plugin","morluto/rea",
 "Jude-Nwachukwu/gtm-attribution-insight-tag","hypit-ai/hypit","ognjengt/founder-skills",
 "docling-project/docling","Jakeschincariol/linkedin-agent-skill","niagalves/guia-basico-LGPD",
 "debpalash/VoiceStudio","vercel-labs/agent-desktop","sergebulaev/instagram-skills",
