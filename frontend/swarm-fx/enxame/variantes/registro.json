@@ -1,0 +1,274 @@
+{
+  "fatia": {
+    "projeto": "FATIA",
+    "desc": "",
+    "config": {
+      "seed": "FATIA",
+      "orb": "anel",
+      "palette": "brasa",
+      "bg": "grade",
+      "entrada": "glitch",
+      "font": "sans",
+      "rad": 0,
+      "scan": true,
+      "density": 898,
+      "speed": 0.0017,
+      "tilt": 0.58
+    }
+  },
+  "preg-o": {
+    "projeto": "Pregão",
+    "desc": "",
+    "config": {
+      "seed": "Pregão",
+      "orb": "chamas",
+      "palette": "ouro",
+      "bg": "grade",
+      "entrada": "glitch",
+      "font": "sans",
+      "rad": 3,
+      "scan": true,
+      "density": 582,
+      "speed": 0.0009,
+      "tilt": 0.43
+    }
+  },
+  "plant-o-certo": {
+    "projeto": "Plantão Certo",
+    "desc": "",
+    "config": {
+      "seed": "Plantão Certo",
+      "orb": "cubo",
+      "palette": "neon",
+      "bg": "hex",
+      "entrada": "glitch",
+      "font": "sans",
+      "rad": 0,
+      "scan": true,
+      "density": 884,
+      "speed": 0.0053,
+      "tilt": 0.55
+    }
+  },
+  "leadscreen": {
+    "projeto": "LeadScreen",
+    "desc": "",
+    "config": {
+      "seed": "LeadScreen",
+      "orb": "chamas",
+      "palette": "gelo",
+      "bg": "grade",
+      "entrada": "zoom",
+      "font": "sans",
+      "rad": 12,
+      "scan": true,
+      "density": 822,
+      "speed": 0.004,
+      "tilt": 0.6
+    }
+  },
+  "estoque-001": {
+    "projeto": "estoque-001",
+    "desc": "",
+    "config": {
+      "seed": "estoque-001",
+      "orb": "teia",
+      "palette": "matrix",
+      "bg": "nada",
+      "entrada": "glitch",
+      "font": "sans",
+      "rad": 6,
+      "scan": false,
+      "density": 669,
+      "speed": 0.0019,
+      "tilt": 0.43
+    }
+  },
+  "estoque-002": {
+    "projeto": "estoque-002",
+    "desc": "",
+    "config": {
+      "seed": "estoque-002#1",
+      "orb": "ferrofluido",
+      "palette": "synthwave",
+      "bg": "hex",
+      "entrada": "fade",
+      "font": "mono",
+      "rad": 3,
+      "scan": true,
+      "density": 720,
+      "speed": 0.0032,
+      "tilt": 0.54
+    }
+  },
+  "estoque-003": {
+    "projeto": "estoque-003",
+    "desc": "",
+    "config": {
+      "seed": "estoque-003",
+      "orb": "teia",
+      "palette": "synthwave",
+      "bg": "hex",
+      "entrada": "zoom",
+      "font": "lucida",
+      "rad": 12,
+      "scan": true,
+      "density": 608,
+      "speed": 0.0043,
+      "tilt": 0.49
+    }
+  },
+  "estoque-004": {
+    "projeto": "estoque-004",
+    "desc": "",
+    "config": {
+      "seed": "estoque-004",
+      "orb": "galaxia",
+      "palette": "brasa",
+      "bg": "grade",
+      "entrada": "zoom",
+      "font": "mono",
+      "rad": 12,
+      "scan": false,
+      "density": 838,
+      "speed": 0.0027,
+      "tilt": 0.28
+    }
+  },
+  "estoque-005": {
+    "projeto": "estoque-005",
+    "desc": "",
+    "config": {
+      "seed": "estoque-005",
+      "orb": "chamas",
+      "palette": "hospital",
+      "bg": "estrelas",
+      "entrada": "slide",
+      "font": "sans",
+      "rad": 0,
+      "scan": false,
+      "density": 800,
+      "speed": 0.002,
+      "tilt": 0.59
+    }
+  },
+  "estoque-006": {
+    "projeto": "estoque-006",
+    "desc": "",
+    "config": {
+      "seed": "estoque-006#1",
+      "orb": "cubo",
+      "palette": "gelo",
+      "bg": "pontos",
+      "entrada": "fade",
+      "font": "courier",
+      "rad": 12,
+      "scan": true,
+      "density": 888,
+      "speed": 0.005,
+      "tilt": 0.4
+    }
+  },
+  "estoque-007": {
+    "projeto": "estoque-007",
+    "desc": "",
+    "config": {
+      "seed": "estoque-007#2",
+      "orb": "teia",
+      "palette": "toxico",
+      "bg": "hex",
+      "entrada": "glitch",
+      "font": "mono",
+      "rad": 6,
+      "scan": true,
+      "density": 557,
+      "speed": 0.0039,
+      "tilt": 0.38
+    }
+  },
+  "estoque-008": {
+    "projeto": "estoque-008",
+    "desc": "",
+    "config": {
+      "seed": "estoque-008",
+      "orb": "helice",
+      "palette": "toxico",
+      "bg": "hex",
+      "entrada": "fade",
+      "font": "mono",
+      "rad": 12,
+      "scan": true,
+      "density": 416,
+      "speed": 0.0047,
+      "tilt": 0.12
+    }
+  },
+  "estoque-009": {
+    "projeto": "estoque-009",
+    "desc": "",
+    "config": {
+      "seed": "estoque-009",
+      "orb": "cubo",
+      "palette": "synthwave",
+      "bg": "grade",
+      "entrada": "slide",
+      "font": "lucida",
+      "rad": 6,
+      "scan": true,
+      "density": 567,
+      "speed": 0.0021,
+      "tilt": 0.13
+    }
+  },
+  "estoque-010": {
+    "projeto": "estoque-010",
+    "desc": "",
+    "config": {
+      "seed": "estoque-010",
+      "orb": "galaxia",
+      "palette": "neon",
+      "bg": "hex",
+      "entrada": "zoom",
+      "font": "mono",
+      "rad": 0,
+      "scan": true,
+      "density": 850,
+      "speed": 0.0041,
+      "tilt": 0.24
+    }
+  },
+  "estoque-011": {
+    "projeto": "estoque-011",
+    "desc": "",
+    "config": {
+      "seed": "estoque-011",
+      "orb": "galaxia",
+      "palette": "ouro",
+      "bg": "hex",
+      "entrada": "glitch",
+      "font": "sans",
+      "rad": 0,
+      "scan": true,
+      "density": 749,
+      "speed": 0.0049,
+      "tilt": 0.4
+    }
+  },
+  "estoque-012": {
+    "projeto": "estoque-012",
+    "desc": "",
+    "config": {
+      "seed": "estoque-012#1",
+      "orb": "cubo",
+      "palette": "hospital",
+      "bg": "pontos",
+      "entrada": "fade",
+      "font": "lucida",
+      "rad": 6,
+      "scan": false,
+      "density": 756,
+      "speed": 0.0032,
+      "tilt": 0.32
+    }
+  }
+}
